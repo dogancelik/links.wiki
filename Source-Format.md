@@ -11,9 +11,10 @@ Example:
       "url": "http://example.com/"
     },
     {
-      "name": "Link 2",
+      "name": "Link 2 (File)",
       "tags": ["foo", "bar"],
-      "url": "http://example.net/"
+      "url": "http://example.net/setup.exe",
+      "type": "file"
     }
   ]
 }
