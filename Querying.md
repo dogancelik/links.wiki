@@ -8,7 +8,7 @@ Only have 3 values: `:file`, `:page`, `:bookmark`
 
 * *Files* are direct links to downloads.
 * *Pages* are links to download pages.
-* *Bookmarks are useful links that are not downloads.
+* *Bookmarks* are useful links that are not downloads.
 
 ### `#tagName`
 
